@@ -27,7 +27,7 @@ What I personally implemented:
 1. Spawn System Redesign. The system from the course had a characteristic that I didn't like—collisions of spawning objects. I tried a different approach: dividing the screen into predefined positions across the width and assigning them when available. Once a position is taken, it is freed up after a few seconds (assuming the objects will move downward). If all positions are occupied, the object will not appear until a spot becomes free.
 2. Object Pools. Instantiating and destroying objects puts a heavy load on the system. I used pools for enemies, projectiles, power-ups, and sounds. The sound pool moves the object with the required component to the specified playback location and plays the requested sound. The power-up pool is mostly implemented in the scene and contains their objects.
 3. Pause Menu. Pauses the game. From here, you can resume the game or return to the main menu.
-5. igh Score Display in the Main Menu. It works via Player Prefs. There is also an option to exit the game.
+5. High Score Display in the Main Menu. It works via Player Prefs. There is also an option to exit the game.
 6. And more...
 
 Throughout the development process, I spent a lot of time optimizing and trying to bring the game to its best form. This is where I was introduced to the Singleton pattern, Player Prefs, C# events, Generics, and much, much more.
